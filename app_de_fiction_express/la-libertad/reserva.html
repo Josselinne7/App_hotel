@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Libertad | Reservar</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-sede="la-libertad">
+<header>
+  <h1>📅 Reservar – La Libertad</h1>
+  <nav>
+    <a href="index.html">ℹ️ Información</a>
+    <a href="habitaciones.html">🛏️ Habitaciones</a>
+    <a href="horarios.html">⏰ Horarios</a>
+    <a href="comida.html">🍽️ Comida</a>
+    <a href="reserva.html" class="activo">📅 Reservar</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Reserva tu habitación con vista al mar 🌊</h2>
+  <form id="formReserva">
+    <label>Nombre completo</label>
+    <input type="text" id="nombre" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Habitación</label>
+    <select id="habitacion" required>
+      <option value="60">Estándar – $60/noche</option>
+      <option value="110">Deluxe Vista Mar – $110/noche</option>
+      <option value="180">Suite Oceánica – $180/noche</option>
+    </select>
+
+    <label>Fecha de entrada</label>
+    <input type="date" id="entrada" required>
+
+    <label>Fecha de salida</label>
+    <input type="date" id="salida" required>
+
+    <button type="submit">Confirmar reserva</button>
+  </form>
+
+  <div id="resumen" class="resumen"></div>
+  <h3>📖 Historial de reservas</h3>
+  <div id="historial" class="resumen"></div>
+</main>
+
+<footer><p>© 2025 Hotel Paraíso – La Libertad</p></footer>
+<script src="../script.js"></script>
+</body>
+</html>
